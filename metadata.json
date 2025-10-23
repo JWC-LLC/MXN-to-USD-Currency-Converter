@@ -1,0 +1,5 @@
+{
+  "name": "Copy of MXN to USD Currency Converter",
+  "description": "A simple and beautiful currency converter that uses the Gemini API to get the latest exchange rate for converting Mexican Pesos to US Dollars.",
+  "requestFramePermissions": []
+}
